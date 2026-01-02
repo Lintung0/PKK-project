@@ -1,0 +1,72 @@
+2026/01/03 02:16:31 ✅ Connected to database
+2026/01/03 02:16:31 ✅ Server running on port :8081
+
+ ┌───────────────────────────────────────────────────┐ 
+ │                   Fiber v2.52.9                   │ 
+ │               http://127.0.0.1:8081               │ 
+ │       (bound on host 0.0.0.0 and port 8081)       │ 
+ │                                                   │ 
+ │ Handlers ............ 34  Processes ........... 1 │ 
+ │ Prefork ....... Disabled  PID ............. 93253 │ 
+ └───────────────────────────────────────────────────┘ 
+
+02:16:44 | 204 |      26.201µs | 127.0.0.1 | OPTIONS | /api/user/profile | -
+02:16:44 | 204 |       21.71µs | 127.0.0.1 | OPTIONS | /api/user/profile | -
+02:16:44 | 200 |    3.532793ms | 127.0.0.1 | GET | /api/user/profile | -
+02:16:44 | 200 |    6.404956ms | 127.0.0.1 | GET | /api/user/profile | -
+02:16:44 | 204 |      25.496µs | 127.0.0.1 | OPTIONS | /api/products | -
+02:16:44 | 200 |    1.898897ms | 127.0.0.1 | GET | /api/products | -
+02:16:44 | 204 |      20.338µs | 127.0.0.1 | OPTIONS | /api/products | -
+02:16:44 | 200 |    1.711427ms | 127.0.0.1 | GET | /api/products | -
+02:16:44 | 200 |    1.712281ms | 127.0.0.1 | GET | /api/user/profile | -
+02:16:44 | 200 |    3.414041ms | 127.0.0.1 | GET | /api/user/profile | -
+02:16:44 | 204 |       55.51µs | 127.0.0.1 | OPTIONS | /api/user/my-orders | -
+02:16:44 | 204 |      20.828µs | 127.0.0.1 | OPTIONS | /api/user/my-orders | -
+02:16:44 | 200 |    3.251556ms | 127.0.0.1 | GET | /api/user/my-orders | -
+02:16:44 | 200 |    5.097766ms | 127.0.0.1 | GET | /api/user/my-orders | -
+02:17:06 | 204 |      27.931µs | 127.0.0.1 | OPTIONS | /api/user/profile | -
+02:17:06 | 204 |      16.869µs | 127.0.0.1 | OPTIONS | /api/user/profile | -
+02:17:06 | 200 |    1.502663ms | 127.0.0.1 | GET | /api/user/profile | -
+02:17:06 | 200 |    2.119534ms | 127.0.0.1 | GET | /api/user/profile | -
+02:17:06 | 200 |    2.194135ms | 127.0.0.1 | GET | /api/user/profile | -
+02:17:06 | 200 |    1.524917ms | 127.0.0.1 | GET | /api/user/profile | -
+02:17:06 | 204 |      27.364µs | 127.0.0.1 | OPTIONS | /api/user/my-orders | -
+02:17:06 | 204 |      19.356µs | 127.0.0.1 | OPTIONS | /api/user/my-orders | -
+02:17:06 | 200 |    2.476694ms | 127.0.0.1 | GET | /api/user/my-orders | -
+02:17:06 | 200 |    2.077496ms | 127.0.0.1 | GET | /api/user/my-orders | -
+02:17:37 | 204 |      22.884µs | 127.0.0.1 | OPTIONS | /api/login | -
+02:17:37 | 200 |  190.062871ms | 127.0.0.1 | POST | /api/login | -
+02:17:37 | 204 |      22.497µs | 127.0.0.1 | OPTIONS | /api/user/profile | -
+02:17:37 | 403 |     130.985µs | 127.0.0.1 | GET | /api/user/profile | -
+02:17:37 | 204 |      23.103µs | 127.0.0.1 | OPTIONS | /api/admin/dashboard | -
+02:17:37 | 204 |      19.288µs | 127.0.0.1 | OPTIONS | /api/admin/dashboard | -
+02:17:37 | 200 |    2.922337ms | 127.0.0.1 | GET | /api/admin/dashboard | -
+02:17:37 | 200 |    5.067448ms | 127.0.0.1 | GET | /api/admin/dashboard | -
+02:17:44 | 204 |      23.387µs | 127.0.0.1 | OPTIONS | /api/products | -
+02:17:44 | 200 |    1.490493ms | 127.0.0.1 | GET | /api/products | -
+02:17:48 | 204 |      29.061µs | 127.0.0.1 | OPTIONS | /api/admin/orders | -
+02:17:48 | 200 |   11.488237ms | 127.0.0.1 | GET | /api/admin/orders | -
+02:17:54 | 204 |      23.604µs | 127.0.0.1 | OPTIONS | /api/admin/orders | -
+02:17:54 | 200 |    8.989085ms | 127.0.0.1 | GET | /api/admin/orders | -
+02:17:55 | 204 |      21.647µs | 127.0.0.1 | OPTIONS | /api/admin/users | -
+02:17:55 | 200 |     1.62164ms | 127.0.0.1 | GET | /api/admin/users | -
+02:18:00 | 204 |      24.258µs | 127.0.0.1 | OPTIONS | /api/admin/sales/weekly | -
+02:18:00 | 400 |     229.946µs | 127.0.0.1 | GET | /api/admin/sales/weekly | -
+02:18:03 | 204 |      21.325µs | 127.0.0.1 | OPTIONS | /api/admin/orders | -
+02:18:03 | 200 |    7.706442ms | 127.0.0.1 | GET | /api/admin/orders | -
+02:18:03 | 204 |      22.038µs | 127.0.0.1 | OPTIONS | /api/products | -
+02:18:03 | 200 |    1.580621ms | 127.0.0.1 | GET | /api/products | -
+02:18:14 | 204 |       47.15µs | 127.0.0.1 | OPTIONS | /api/products | -
+02:18:14 | 204 |      25.288µs | 127.0.0.1 | OPTIONS | /api/products | -
+02:18:14 | 200 |    2.674515ms | 127.0.0.1 | GET | /api/products | -
+02:18:14 | 200 |    1.655852ms | 127.0.0.1 | GET | /api/products | -
+02:18:15 | 204 |      22.728µs | 127.0.0.1 | OPTIONS | /api/admin/dashboard | -
+02:18:15 | 204 |      21.614µs | 127.0.0.1 | OPTIONS | /api/admin/dashboard | -
+02:18:15 | 200 |    2.944263ms | 127.0.0.1 | GET | /api/admin/dashboard | -
+02:18:15 | 200 |    3.087119ms | 127.0.0.1 | GET | /api/admin/dashboard | -
+02:18:25 | 204 |      20.897µs | 127.0.0.1 | OPTIONS | /api/products | -
+02:18:25 | 200 |    1.454271ms | 127.0.0.1 | GET | /api/products | -
+02:18:32 | 204 |      26.152µs | 127.0.0.1 | OPTIONS | /api/admin/products/2 | -
+02:18:32 | 200 |   10.863085ms | 127.0.0.1 | PUT | /api/admin/products/2 | -
+02:18:35 | 204 |      55.026µs | 127.0.0.1 | OPTIONS | /api/products | -
+02:18:35 | 200 |    1.339156ms | 127.0.0.1 | GET | /api/products | -
